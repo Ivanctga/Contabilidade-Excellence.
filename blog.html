@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog da Excellence Contabilidade. Dicas, guias e conteúdo educativo sobre contabilidade, tributação e negócios.">
+    <title>Blog | Excellence Contabilidade</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/blog.css">
+</head>
+<body>
+    <!-- HEADER & NAV -->
+    <header id="header" class="scrolled"> <!-- Scrolled by default on internal pages if you want a white background immediately -->
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-chart-line logo-icon"></i>
+                <span class="logo-text">Excellence<span class="logo-dot">.</span></span>
+            </a>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html#hero" class="nav-link">Início</a></li>
+                    <li><a href="index.html#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="index.html#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="index.html#diferenciais" class="nav-link">Diferenciais</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="index.html#contato" class="btn btn-primary btn-sm">Fale Conosco</a>
+                <button class="mobile-menu-toggle" aria-label="Abrir menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- BLOG HERO SECTION -->
+        <section class="blog-hero">
+            <div class="container">
+                <div class="blog-hero-content text-center">
+                    <span class="badge">Conteúdo Educativo</span>
+                    <h1 class="headline">Nosso <span>Blog</span></h1>
+                    <p class="subheadline">Insights, dicas práticas e as últimas atualizações sobre contabilidade, tributação e gestão empresarial para ajudar seu negócio a decolar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG GRID SECTION -->
+        <section class="blog-section section-bg reveal fade-up">
+            <div class="container">
+                <!-- Controles do Blog: Busca e Filtros -->
+                <div class="blog-controls">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-search"></i>
+                        <input type="text" id="blogSearch" placeholder="Buscar artigos por título ou assunto...">
+                    </div>
+                    <div class="blog-filters">
+                        <button class="filter-btn active" data-filter="Todos">Todos</button>
+                        <button class="filter-btn" data-filter="Tributário">Tributário</button>
+                        <button class="filter-btn" data-filter="Gestão">Gestão</button>
+                        <button class="filter-btn" data-filter="Empreendedorismo">Empreendedorismo</button>
+                    </div>
+                </div>
+
+                <div class="swiper blog-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Post 1 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/blog_imposto.png" alt="Calculadora e gráficos de planejamento tributário">
+                            <div class="blog-category">Tributário</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 10 Mai 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Como pagar menos imposto legalmente</a></h3>
+                            <p class="blog-excerpt">Descubra como um planejamento tributário estratégico e totalmente legalizado pode reduzir significativamente a carga tributária da sua empresa.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 2 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/blog_mei.png" alt="Empresário analisando documentos">
+                            <div class="blog-category">Empreendedorismo</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 05 Mai 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 4 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Diferença entre MEI e ME: Qual a melhor opção?</a></h3>
+                            <p class="blog-excerpt">Entenda os limites de faturamento, vantagens e obrigações de cada modelo para tomar a melhor decisão na hora de formalizar seu negócio.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 3 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/blog_abertura.png" alt="Aperto de mão corporativo na abertura de empresa">
+                            <div class="blog-category">Gestão</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 28 Abr 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 6 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Passo a passo definitivo para abrir sua empresa</a></h3>
+                            <p class="blog-excerpt">Desde a escolha do tipo jurídico até a obtenção do CNPJ: confira um guia completo e sem burocracia para tirar sua ideia do papel.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 4 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/blog_irpj.png" alt="Formulários e calculadora para IRPJ">
+                            <div class="blog-category">Tributário</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 20 Abr 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Tudo o que você precisa saber sobre o IRPJ</a></h3>
+                            <p class="blog-excerpt">Um guia completo sobre o Imposto de Renda Pessoa Jurídica, suas alíquotas, formas de apuração e como evitar multas na declaração.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 5 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/about.png" alt="Reunião de equipe de RH e contabilidade">
+                            <div class="blog-category">Gestão</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 15 Abr 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 4 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Folha de Pagamento: Como evitar processos</a></h3>
+                            <p class="blog-excerpt">Aprenda as melhores práticas para a gestão da folha de pagamento e garanta a conformidade trabalhista da sua empresa, evitando passivos.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 6 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/hero.png" alt="Dashboard financeiro com métricas de crescimento">
+                            <div class="blog-category">Gestão</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 10 Abr 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 6 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">5 métricas financeiras essenciais</a></h3>
+                            <p class="blog-excerpt">Conheça os indicadores-chave de desempenho (KPIs) que todo empresário deve acompanhar para garantir a saúde financeira do negócio.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 7 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/blog_abertura.png" alt="Segurança digital corporativa">
+                            <div class="blog-category">Empreendedorismo</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 05 Abr 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 3 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">O que é e por que ter um Certificado Digital?</a></h3>
+                            <p class="blog-excerpt">Desmistificando o Certificado Digital: entenda para que serve, quais os tipos disponíveis e por que ele é obrigatório para a maioria das empresas.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 8 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/blog_imposto.png" alt="Comparação de regimes tributários">
+                            <div class="blog-category">Tributário</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 01 Abr 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 8 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Lucro Real vs. Lucro Presumido</a></h3>
+                            <p class="blog-excerpt">Uma análise detalhada das diferenças entre os regimes de tributação Lucro Real e Lucro Presumido para ajudar na escolha mais vantajosa.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 9 -->
+                    <article class="swiper-slide blog-card">
+                        <div class="blog-card-image">
+                            <img src="assets/images/blog_mei.png" alt="Organização de notas fiscais">
+                            <div class="blog-category">Gestão</div>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 25 Mar 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 min de leitura</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Como organizar as notas fiscais da sua empresa</a></h3>
+                            <p class="blog-excerpt">Dicas práticas de organização e arquivamento de notas fiscais para facilitar a contabilidade, evitar perdas e manter o compliance.</p>
+                            <a href="#" class="read-more">Ler Artigo <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    </div> <!-- End swiper-wrapper -->
+                    
+                    <!-- Swiper Controls -->
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div> <!-- End blog-swiper -->
+            </div>
+        </section>
+        
+        <!-- CTA INTERMEDIÁRIO -->
+        <section class="cta-section reveal fade-up">
+            <div class="container cta-container">
+                <div class="cta-content text-center">
+                    <h2>Precisa de ajuda especializada?</h2>
+                    <p>Não deixe a burocracia travar o seu crescimento. Nossos especialistas estão prontos para analisar sua empresa e propor as melhores soluções.</p>
+                    <a href="index.html#contato" class="btn btn-primary btn-lg">Falar com um Especialista</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER SECTION -->
+        <section class="newsletter-section section-bg reveal fade-up">
+            <div class="container newsletter-container">
+                <div class="newsletter-content text-center">
+                    <h2>Assine nossa Newsletter</h2>
+                    <p>Receba as melhores dicas de contabilidade, gestão e tributação diretamente no seu e-mail.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" id="newsEmail" placeholder="Seu melhor e-mail corporativo" required>
+                            <button type="submit" class="btn btn-primary" id="newsSubmitBtn">Inscrever-se</button>
+                        </div>
+                        <div id="newsFeedback" class="form-feedback hidden"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-chart-line logo-icon"></i>
+                    <span class="logo-text">Excellence<span class="logo-dot">.</span></span>
+                </a>
+                <p>Oferecendo soluções contábeis e fiscais com excelência, ética e foco total em resultados para nossos clientes há mais de 15 anos.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="index.html#hero">Início</a></li>
+                    <li><a href="index.html#sobre">Quem Somos</a></li>
+                    <li><a href="index.html#servicos">Nossos Serviços</a></li>
+                    <li><a href="index.html#diferenciais">Por que nos escolher?</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="index.html#contato">Contato</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Serviços</h3>
+                <ul>
+                    <li><a href="#">Abertura de Empresas</a></li>
+                    <li><a href="#">Contabilidade Empresarial</a></li>
+                    <li><a href="#">Planejamento Tributário</a></li>
+                    <li><a href="#">Consultoria Fiscal</a></li>
+                    <li><a href="#">Departamento Pessoal</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Horário de Atendimento</h3>
+                <ul class="hours-list">
+                    <li><span>Seg - Sex:</span> 08:00 - 18:00</li>
+                    <li><span>Sábado:</span> Fechado</li>
+                    <li><span>Domingo:</span> Fechado</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Excellence Contabilidade. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" aria-label="Voltar ao topo" class="scroll-to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/blog.js"></script>
+</body>
+</html>
